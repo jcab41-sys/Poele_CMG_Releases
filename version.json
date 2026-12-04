@@ -1,6 +1,6 @@
 {
-  "version": "1.7",
+  "version": "1.8",
   "apk": "PoeleCMG.apk",
-  "taille": 50919,
-  "notes": "- Plusieurs téléphones (et bientôt la télécommande murale) peuvent piloter le poêle en même temps : connexions éclair et nouvel essai automatique"
+  "taille": 51187,
+  "notes": "- Les nouvelles versions sont proposées automatiquement : à chaque ouverture de l'appli, et par notification toutes les 6 h"
 }

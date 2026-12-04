@@ -1,7 +1,8 @@
 # Poêle CMG — versions
 
-Versions de l'appli Android **Poêle CMG** (pilotage local des poêles CMG équipés du module WiFire HottoH).
+Dernière version de l'appli Android **Poêle CMG** (pilotage local des poêles CMG équipés du module WiFire HottoH).
 
-**Installer :** ouvrez la dernière version dans [Releases](../../releases/latest) et téléchargez le fichier `.apk`.
+**Installer :** téléchargez [PoeleCMG.apk](PoeleCMG.apk) (bouton « Download raw file ») et ouvrez-le sur le téléphone.
 
-Une fois installée, l'appli vérifie elle-même chaque jour s'il existe une nouvelle version et propose de l'installer.
+Une fois installée, l'appli vérifie elle-même chaque jour s'il existe une nouvelle version (`version.json`) et propose de l'installer.
+Un seul fichier APK est conservé : il est remplacé à chaque nouvelle version.

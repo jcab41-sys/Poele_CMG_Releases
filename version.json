@@ -1,6 +1,6 @@
 {
-  "version": "1.4",
+  "version": "1.5",
   "apk": "PoeleCMG.apk",
-  "taille": 43471,
-  "notes": "- Mises à jour automatiques de l'appli\n- Alertes du poêle (granulés, échec d'allumage, porte ouverte) et jauge de granulés\n- Programmation simplifiée : Mon rythme, raccourcis\n- Démarrage plus rapide"
+  "taille": 46543,
+  "notes": "- Nouvel assistant « Installer le poêle sur le Wi-Fi » (Réglages), sans AppFire\n- Petites améliorations"
 }

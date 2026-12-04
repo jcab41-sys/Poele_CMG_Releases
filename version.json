@@ -1,6 +1,6 @@
 {
-  "version": "1.8",
+  "version": "1.9",
   "apk": "PoeleCMG.apk",
-  "taille": 51187,
-  "notes": "- Les nouvelles versions sont proposées automatiquement : à chaque ouverture de l'appli, et par notification toutes les 6 h"
+  "taille": 51519,
+  "notes": "- Les mises à jour sont proposées automatiquement (ouverture de l'appli + notification)\n- Correction : la fenêtre d'installation des mises à jour s'affiche bien sur les Android récents\n- Plusieurs téléphones peuvent piloter le poêle en même temps"
 }

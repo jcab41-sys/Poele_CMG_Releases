@@ -1,6 +1,6 @@
 {
-  "version": "1.5",
+  "version": "1.6",
   "apk": "PoeleCMG.apk",
-  "taille": 46543,
-  "notes": "- Nouvel assistant « Installer le poêle sur le Wi-Fi » (Réglages), sans AppFire\n- Petites améliorations"
+  "taille": 51079,
+  "notes": "- Assistant Wi-Fi : connexion automatique au module (appui 8 s + code de l'étiquette)\n- Nouvelle page Aide (Wi-Fi, accès à distance, mises à jour, granulés, programmation)"
 }

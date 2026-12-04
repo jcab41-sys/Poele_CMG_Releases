@@ -1,6 +1,6 @@
 {
-  "version": "1.6",
+  "version": "1.7",
   "apk": "PoeleCMG.apk",
-  "taille": 51079,
-  "notes": "- Assistant Wi-Fi : connexion automatique au module (appui 8 s + code de l'étiquette)\n- Nouvelle page Aide (Wi-Fi, accès à distance, mises à jour, granulés, programmation)"
+  "taille": 50919,
+  "notes": "- Plusieurs téléphones (et bientôt la télécommande murale) peuvent piloter le poêle en même temps : connexions éclair et nouvel essai automatique"
 }

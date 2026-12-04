@@ -1,6 +1,6 @@
 {
-  "version": "1.9",
+  "version": "1.10",
   "apk": "PoeleCMG.apk",
-  "taille": 51519,
-  "notes": "- Les mises à jour sont proposées automatiquement (ouverture de l'appli + notification)\n- Correction : la fenêtre d'installation des mises à jour s'affiche bien sur les Android récents\n- Plusieurs téléphones peuvent piloter le poêle en même temps"
+  "taille": 51611,
+  "notes": "- Le poêle reste joignable à la maison même avec le VPN WireGuard activé\n- Mises à jour proposées automatiquement, fenêtre d'installation corrigée\n- Plusieurs téléphones en même temps"
 }

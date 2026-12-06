@@ -1,6 +1,6 @@
 {
-  "version": "1.16",
+  "version": "1.17",
   "apk": "PoeleCMG.apk",
-  "taille": 59927,
-  "notes": "- Thermomètres Bluetooth ThermoPro (via la télécommande) : température du canapé affichée\n- Option « le poêle chauffe d'après le canapé »"
+  "taille": 60347,
+  "notes": "- Sous la consigne : température réelle d'arrêt et de rallumage du poêle, mesurée par la télécommande"
 }

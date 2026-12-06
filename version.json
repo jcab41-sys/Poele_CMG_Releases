@@ -1,6 +1,6 @@
 {
-  "version": "1.15",
+  "version": "1.16",
   "apk": "PoeleCMG.apk",
-  "taille": 58251,
-  "notes": "- Correction : l'installation Wi-Fi de la télécommande et du module était refusée par Android (autorisation manquante)"
+  "taille": 59927,
+  "notes": "- Thermomètres Bluetooth ThermoPro (via la télécommande) : température du canapé affichée\n- Option « le poêle chauffe d'après le canapé »"
 }

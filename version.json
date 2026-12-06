@@ -1,6 +1,6 @@
 {
-  "version": "1.10",
+  "version": "1.11",
   "apk": "PoeleCMG.apk",
-  "taille": 51611,
-  "notes": "- Le poêle reste joignable à la maison même avec le VPN WireGuard activé\n- Mises à jour proposées automatiquement, fenêtre d'installation corrigée\n- Plusieurs téléphones en même temps"
+  "taille": 51615,
+  "notes": "- Correction : l'activation de la programmation du poêle fonctionne (le poêle attendait la valeur 2)\n- Le raccourci « Je suis rentré » réactive correctement la programmation"
 }

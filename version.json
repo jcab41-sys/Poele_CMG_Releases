@@ -1,6 +1,6 @@
 {
-  "version": "1.14",
+  "version": "1.15",
   "apk": "PoeleCMG.apk",
-  "taille": 58231,
-  "notes": "- Installer la télécommande murale sur le Wi-Fi depuis l'appli (Réglages > Télécommande murale)\n- Le nom et le mot de passe du Wi-Fi sont repris de l'installation du poêle\n- Nouvelle page d'aide sur la télécommande"
+  "taille": 58251,
+  "notes": "- Correction : l'installation Wi-Fi de la télécommande et du module était refusée par Android (autorisation manquante)"
 }

@@ -1,6 +1,6 @@
 {
-  "version": "1.17",
+  "version": "1.18",
   "apk": "PoeleCMG.apk",
-  "taille": 60347,
-  "notes": "- Sous la consigne : température réelle d'arrêt et de rallumage du poêle, mesurée par la télécommande"
+  "taille": 60687,
+  "notes": "- Thermomètre Bluetooth : « Ne plus utiliser de thermomètre », renommage corrigé, le nom choisi s'affiche partout"
 }

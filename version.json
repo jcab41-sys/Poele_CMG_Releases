@@ -1,6 +1,6 @@
 {
-  "version": "1.11",
+  "version": "1.12",
   "apk": "PoeleCMG.apk",
-  "taille": 51615,
-  "notes": "- Correction : l'activation de la programmation du poêle fonctionne (le poêle attendait la valeur 2)\n- Le raccourci « Je suis rentré » réactive correctement la programmation"
+  "taille": 52223,
+  "notes": "- Jauge de granulés corrigée : tout le temps de chauffe est compté, même quand le téléphone espace ses lectures\n- Nouveau bouton « Corriger le niveau » (vide, ¼, ½, ¾, plein) : l'appli apprend la vraie consommation\n- Activation de la programmation du poêle corrigée"
 }

@@ -1,6 +1,6 @@
 {
-  "version": "1.13",
+  "version": "1.14",
   "apk": "PoeleCMG.apk",
-  "taille": 55879,
-  "notes": "- Prise en charge de la télécommande murale : l'appli passe par elle quand elle est présente\n- Jauge de granulés et « Mon rythme » partagés entre tous les téléphones via la télécommande\n- Température de la sonde de la télécommande affichée"
+  "taille": 58231,
+  "notes": "- Installer la télécommande murale sur le Wi-Fi depuis l'appli (Réglages > Télécommande murale)\n- Le nom et le mot de passe du Wi-Fi sont repris de l'installation du poêle\n- Nouvelle page d'aide sur la télécommande"
 }

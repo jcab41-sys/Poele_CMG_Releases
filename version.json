@@ -1,6 +1,6 @@
 {
-  "version": "1.12",
+  "version": "1.13",
   "apk": "PoeleCMG.apk",
-  "taille": 52223,
-  "notes": "- Jauge de granulés corrigée : tout le temps de chauffe est compté, même quand le téléphone espace ses lectures\n- Nouveau bouton « Corriger le niveau » (vide, ¼, ½, ¾, plein) : l'appli apprend la vraie consommation\n- Activation de la programmation du poêle corrigée"
+  "taille": 55879,
+  "notes": "- Prise en charge de la télécommande murale : l'appli passe par elle quand elle est présente\n- Jauge de granulés et « Mon rythme » partagés entre tous les téléphones via la télécommande\n- Température de la sonde de la télécommande affichée"
 }

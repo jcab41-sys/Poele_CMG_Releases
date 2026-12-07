@@ -1,6 +1,6 @@
 {
-  "version": "0.9.2",
+  "version": "0.9.3",
   "bin": "telecommande.bin",
-  "taille": 1509888,
-  "notes": "Double toucher pour allumer/éteindre, anti-rebond du tactile, réservoir plein depuis l'écran."
+  "taille": 1509920,
+  "notes": "La température se met à jour aussi quand l'écran est en veille."
 }

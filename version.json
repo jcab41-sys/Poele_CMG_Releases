@@ -1,6 +1,6 @@
 {
-  "version": "1.19",
+  "version": "1.20",
   "apk": "PoeleCMG.apk",
-  "taille": 60931,
-  "notes": "- Télécommande murale : recherche aussi sur le réseau du poêle, et message d'erreur plus clair"
+  "taille": 60955,
+  "notes": "- Correction : l'appli peut enfin parler à la télécommande murale"
 }

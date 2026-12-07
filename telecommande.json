@@ -1,6 +1,6 @@
 {
-  "version": "0.9.5",
+  "version": "0.9.6",
   "bin": "telecommande.bin",
-  "taille": 1511088,
-  "notes": "Granulés : le texte ne chevauche plus le titre."
+  "taille": 1511472,
+  "notes": "Accueil : l'autre thermomètre affiché pour information, à la taille de la consigne."
 }

@@ -1,6 +1,6 @@
 {
-  "version": "0.9.6",
+  "version": "0.9.7",
   "bin": "telecommande.bin",
-  "taille": 1511472,
-  "notes": "Accueil : l'autre thermomètre affiché pour information, à la taille de la consigne."
+  "taille": 1511600,
+  "notes": "Une consigne changée ailleurs (appli, poêle) est reprise par la télécommande."
 }

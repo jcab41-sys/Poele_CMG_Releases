@@ -1,6 +1,6 @@
 {
-  "version": "1.23",
+  "version": "1.24",
   "apk": "PoeleCMG.apk",
-  "taille": 65643,
-  "notes": "- Granulés : la télécommande reprend le stock connu du téléphone"
+  "taille": 65699,
+  "notes": "- Prévient quand la télécommande ne répond pas et que l'ordre part directement au poêle"
 }

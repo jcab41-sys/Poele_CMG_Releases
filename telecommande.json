@@ -1,6 +1,6 @@
 {
-  "version": "0.9",
+  "version": "0.9.1",
   "bin": "telecommande.bin",
-  "taille": 1508912,
-  "notes": "Nouvelle interface (jauge, flamme, onglets)."
+  "taille": 1509104,
+  "notes": "Correction : plus de carré noir autour de la température."
 }

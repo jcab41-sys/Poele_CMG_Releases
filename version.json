@@ -1,6 +1,6 @@
 {
-  "version": "1.20",
+  "version": "1.21",
   "apk": "PoeleCMG.apk",
-  "taille": 60955,
-  "notes": "- Correction : l'appli peut enfin parler à la télécommande murale"
+  "taille": 61231,
+  "notes": "- Choix de ce que suit le poêle : sa sonde, le thermomètre, la télécommande ou les deux (télécommande 0.8 nécessaire)"
 }

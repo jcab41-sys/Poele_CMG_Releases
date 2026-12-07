@@ -1,0 +1,6 @@
+{
+  "version": "0.9",
+  "bin": "telecommande.bin",
+  "taille": 1508912,
+  "notes": "Nouvelle interface (jauge, flamme, onglets)."
+}

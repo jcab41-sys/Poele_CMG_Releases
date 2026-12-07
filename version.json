@@ -1,6 +1,6 @@
 {
-  "version": "1.21",
+  "version": "1.22",
   "apk": "PoeleCMG.apk",
-  "taille": 61231,
-  "notes": "- Choix de ce que suit le poêle : sa sonde, le thermomètre, la télécommande ou les deux (télécommande 0.8 nécessaire)"
+  "taille": 65515,
+  "notes": "- Nouvel accueil : jauge ronde et flamme animée\n- Nouvelle programmation par moments (Réveil, Journée, Soirée…)\n- Mise à jour de la télécommande par le Wi-Fi"
 }

@@ -1,6 +1,6 @@
 {
-  "version": "0.9.3",
+  "version": "0.9.4",
   "bin": "telecommande.bin",
-  "taille": 1509920,
-  "notes": "La température se met à jour aussi quand l'écran est en veille."
+  "taille": 1511088,
+  "notes": "Accueil : thermomètre du canapé et sonde murale affichés côte à côte."
 }

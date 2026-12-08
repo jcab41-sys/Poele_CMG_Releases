@@ -1,6 +1,6 @@
 {
-  "version": "1.0.2",
+  "version": "1.0.3",
   "bin": "telecommande.bin",
   "taille": 1517312,
-  "notes": "Accueil : température d'arrêt et de rallumage mesurées."
+  "notes": "Affiche la puissance réglée (comme AppFire)."
 }

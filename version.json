@@ -1,6 +1,6 @@
 {
-  "version": "1.27",
+  "version": "1.28",
   "apk": "PoeleCMG.apk",
-  "taille": 66579,
-  "notes": "- Permet d'enlever un ancien raccourci resté dans le programme"
+  "taille": 66599,
+  "notes": "- « Le thermomètre » et « Les deux » utilisables sans choisir le thermomètre avant"
 }

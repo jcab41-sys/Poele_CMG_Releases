@@ -1,6 +1,6 @@
 {
-  "version": "1.0",
+  "version": "1.0.1",
   "bin": "telecommande.bin",
-  "taille": 1516848,
-  "notes": "Nouveaux raccourcis (maison, week-end) avec bandeau sur l'accueil."
+  "taille": 1517088,
+  "notes": "« Les deux » choisit tout seul le thermomètre entendu."
 }

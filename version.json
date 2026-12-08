@@ -1,6 +1,6 @@
 {
-  "version": "1.28",
+  "version": "1.29",
   "apk": "PoeleCMG.apk",
-  "taille": 66599,
-  "notes": "- « Le thermomètre » et « Les deux » utilisables sans choisir le thermomètre avant"
+  "taille": 66595,
+  "notes": "- Températures d'arrêt et de rallumage plus claires"
 }

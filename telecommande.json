@@ -1,6 +1,6 @@
 {
-  "version": "1.0.1",
+  "version": "1.0.2",
   "bin": "telecommande.bin",
-  "taille": 1517088,
-  "notes": "« Les deux » choisit tout seul le thermomètre entendu."
+  "taille": 1517312,
+  "notes": "Accueil : température d'arrêt et de rallumage mesurées."
 }

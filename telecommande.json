@@ -1,6 +1,6 @@
 {
-  "version": "0.9.8",
+  "version": "0.9.9",
   "bin": "telecommande.bin",
-  "taille": 1513168,
-  "notes": "Redémarre toute seule si elle se bloque, et affiche la cause du dernier redémarrage."
+  "taille": 1514560,
+  "notes": "Avec la programmation, la consigne suit le moment en cours (Éco, Confort, Confort+)."
 }

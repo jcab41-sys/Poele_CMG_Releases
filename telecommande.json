@@ -1,6 +1,6 @@
 {
-  "version": "0.9.9",
+  "version": "1.0",
   "bin": "telecommande.bin",
-  "taille": 1514560,
-  "notes": "Avec la programmation, la consigne suit le moment en cours (Éco, Confort, Confort+)."
+  "taille": 1516848,
+  "notes": "Nouveaux raccourcis (maison, week-end) avec bandeau sur l'accueil."
 }

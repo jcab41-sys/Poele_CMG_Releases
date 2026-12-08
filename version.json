@@ -1,6 +1,6 @@
 {
-  "version": "1.26",
+  "version": "1.27",
   "apk": "PoeleCMG.apk",
-  "taille": 66355,
-  "notes": "- Raccourcis « à la maison » et « comme le week-end » partagés avec la télécommande, bandeau pour les annuler"
+  "taille": 66579,
+  "notes": "- Permet d'enlever un ancien raccourci resté dans le programme"
 }

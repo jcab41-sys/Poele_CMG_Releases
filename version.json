@@ -1,6 +1,6 @@
 {
-  "version": "1.32",
+  "version": "1.33",
   "apk": "PoeleCMG.apk",
-  "taille": 67439,
-  "notes": "- Températures du programme non modifiables sans la télécommande (évite les erreurs)"
+  "taille": 67451,
+  "notes": "- Mise à jour de la télécommande : attend jusqu'à 4 min au lieu de 20 s"
 }

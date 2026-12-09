@@ -1,6 +1,6 @@
 {
-  "version": "1.0.6",
+  "version": "1.0.7",
   "bin": "telecommande.bin",
-  "taille": 1517440,
-  "notes": "Programmation servie depuis la mémoire si le poêle tarde à répondre."
+  "taille": 1517488,
+  "notes": "Si le poêle ne répond pas, la télécommande espace ses essais pour ne pas saturer son module."
 }

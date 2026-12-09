@@ -1,6 +1,6 @@
 {
-  "version": "1.0.4",
+  "version": "1.0.5",
   "bin": "telecommande.bin",
-  "taille": 1517408,
-  "notes": "Reprend les températures Éco/Confort changées à distance."
+  "taille": 1517312,
+  "notes": "Correction : les températures voulues ne se décalent plus toutes seules."
 }

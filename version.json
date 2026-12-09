@@ -1,6 +1,6 @@
 {
-  "version": "1.30",
+  "version": "1.31",
   "apk": "PoeleCMG.apk",
-  "taille": 67051,
-  "notes": "- À distance : vraies températures affichées (sans le décalage de la télécommande)"
+  "taille": 67395,
+  "notes": "- Retrouve toute seule la télécommande si son adresse change"
 }

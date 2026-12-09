@@ -1,6 +1,6 @@
 {
-  "version": "1.34",
+  "version": "1.35",
   "apk": "PoeleCMG.apk",
-  "taille": 67463,
-  "notes": "- Lecture de la programmation plus patiente"
+  "taille": 67711,
+  "notes": "- Nouvelle adresse du poêle transmise à la télécommande"
 }

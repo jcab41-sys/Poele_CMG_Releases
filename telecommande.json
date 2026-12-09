@@ -1,6 +1,6 @@
 {
-  "version": "1.0.5",
+  "version": "1.0.6",
   "bin": "telecommande.bin",
-  "taille": 1517312,
-  "notes": "Correction : les températures voulues ne se décalent plus toutes seules."
+  "taille": 1517440,
+  "notes": "Programmation servie depuis la mémoire si le poêle tarde à répondre."
 }

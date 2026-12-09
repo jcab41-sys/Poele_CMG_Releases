@@ -1,6 +1,6 @@
 {
-  "version": "1.0.3",
+  "version": "1.0.4",
   "bin": "telecommande.bin",
-  "taille": 1517312,
-  "notes": "Affiche la puissance réglée (comme AppFire)."
+  "taille": 1517408,
+  "notes": "Reprend les températures Éco/Confort changées à distance."
 }

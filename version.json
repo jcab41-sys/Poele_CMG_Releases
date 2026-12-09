@@ -1,6 +1,6 @@
 {
-  "version": "1.29",
+  "version": "1.30",
   "apk": "PoeleCMG.apk",
-  "taille": 66595,
-  "notes": "- Températures d'arrêt et de rallumage plus claires"
+  "taille": 67051,
+  "notes": "- À distance : vraies températures affichées (sans le décalage de la télécommande)"
 }

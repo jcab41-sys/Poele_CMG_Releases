@@ -1,6 +1,6 @@
 {
-  "version": "1.36",
+  "version": "1.37",
   "apk": "PoeleCMG.apk",
-  "taille": 68711,
-  "notes": "- Rappel du produit anti-bistre (une fois par semaine)"
+  "taille": 68979,
+  "notes": "- Case à cocher pour activer ou désactiver le rappel anti-bistre"
 }

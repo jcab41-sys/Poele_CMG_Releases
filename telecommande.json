@@ -1,6 +1,6 @@
 {
-  "version": "1.1",
+  "version": "1.1.1",
   "bin": "telecommande.bin",
-  "taille": 1521472,
-  "notes": "Pastille anti-bistre sur l'accueil."
+  "taille": 1522848,
+  "notes": "Rappel anti-bistre désactivable (case dans Réglages)."
 }

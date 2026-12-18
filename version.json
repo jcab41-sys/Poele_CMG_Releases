@@ -1,6 +1,6 @@
 {
-  "version": "1.37",
+  "version": "1.38",
   "apk": "PoeleCMG.apk",
-  "taille": 68979,
-  "notes": "- Case à cocher pour activer ou désactiver le rappel anti-bistre"
+  "taille": 69783,
+  "notes": "- Correction : le programme était décalé d'un jour dans le poêle\n- Historique des états du poêle"
 }

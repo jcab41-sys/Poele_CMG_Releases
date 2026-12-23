@@ -1,6 +1,6 @@
 {
-  "version": "1.38",
+  "version": "1.39",
   "apk": "PoeleCMG.apk",
-  "taille": 69783,
-  "notes": "- Correction : le programme était décalé d'un jour dans le poêle\n- Historique des états du poêle"
+  "taille": 70531,
+  "notes": "- « Chauffer maintenant » : jusqu'à une température, puis retour au programme"
 }

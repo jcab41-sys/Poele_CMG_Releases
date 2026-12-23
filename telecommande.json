@@ -1,6 +1,6 @@
 {
-  "version": "1.1.2",
+  "version": "1.2",
   "bin": "telecommande.bin",
-  "taille": 1523808,
-  "notes": "Bons jours de la semaine pour le programme, et historique des états."
+  "taille": 1526848,
+  "notes": "Chauffer maintenant jusqu'à une température, puis retour au programme."
 }

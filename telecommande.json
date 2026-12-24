@@ -1,1 +1,1 @@
-{"version": "1.2.1", "bin": "telecommande.bin", "taille": 1528112, "notes": "Réarmement après « plus de granulés » : arrêt puis rallumage automatique."}
+{"version": "1.2.2", "bin": "telecommande.bin", "taille": 1528272, "notes": "Chauffer maintenant : coupe le mode éco pendant la chauffe pour que le poêle sorte de veille, puis le remet."}

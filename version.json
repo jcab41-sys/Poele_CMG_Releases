@@ -1,6 +1,1 @@
-{
-  "version": "1.39",
-  "apk": "PoeleCMG.apk",
-  "taille": 70531,
-  "notes": "- « Chauffer maintenant » : jusqu'à une température, puis retour au programme"
-}
+{"version": "1.40", "apk": "PoeleCMG.apk", "taille": 71043, "notes": "Bouton « J'ai rempli » quand le poêle signale plus de granulés : arrêt puis rallumage automatique."}
